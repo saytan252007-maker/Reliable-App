@@ -1,0 +1,7 @@
+{
+  "name": " ReliableDeals - The Ultimate Budget Hunter",
+  "description": "A smart shopping assistant that finds the most reliable, high-value, and cheap products across major platforms using real-time search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
